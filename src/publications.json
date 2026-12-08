@@ -34,6 +34,27 @@
         ".memo": "Any memo here. This will not be used by TypeScript."
     },
     {
+        "title": "No Sigmoid Required: Exact Feasibility for Constrained qEHVI",
+        "authorNames": [
+            "Shuhei Watanabe",
+            "Kaito Baba"
+        ],
+        "firstAuthors": [
+            "Shuhei Watanabe",
+            "Kaito Baba"
+        ],
+        "venueName": "arXiv:2612.10384",
+        "venueType": "Preprint",
+        "isForthcoming": false,
+        "publishedMonth": 12,
+        "publishedYear": 2026,
+        "urls": {
+            "paper": "https://openreview.net/forum?id=EORH0gZE8s",
+            "arxiv": "https://arxiv.org/abs/2612.10384"
+        },
+        ".memo": "TODO: ICLR"
+    },
+    {
         "title": "Optuna Constrained Tree-Structured Parzen Estimator Is a Joint Density Generalization of c-TPE",
         "authorNames": [
             "Shuhei Watanabe",
