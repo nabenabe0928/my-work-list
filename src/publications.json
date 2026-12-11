@@ -34,6 +34,29 @@
         ".memo": "Any memo here. This will not be used by TypeScript."
     },
     {
+        "title": "How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance",
+        "authorNames": [
+            "Takuya Hiraoka",
+            "Gang Yan",
+            "Yang Chen",
+            "Motoki Omura",
+            "Hideyuki Ichiwara",
+            "Shuhei Watanabe",
+            "Hirokazu Ishida"
+        ],
+        "firstAuthors": [
+            "Takuya Hiraoka"
+        ],
+        "venueName": "arXiv:2612.10747",
+        "venueType": "Preprint",
+        "isForthcoming": false,
+        "publishedMonth": 12,
+        "publishedYear": 2026,
+        "urls": {
+            "arxiv": "https://arxiv.org/abs/2612.10747"
+        }
+    },
+    {
         "title": "No Sigmoid Required: Exact Feasibility for Constrained qEHVI",
         "authorNames": [
             "Shuhei Watanabe",
@@ -73,8 +96,12 @@
     },
     {
         "title": "LLM Meets Optuna: Potential, Challenges, and Lessons",
-        "authorNames": ["Shuhei Watanabe"],
-        "firstAuthors": ["Shuhei Watanabe"],
+        "authorNames": [
+            "Shuhei Watanabe"
+        ],
+        "firstAuthors": [
+            "Shuhei Watanabe"
+        ],
         "venueName": "Meta Adaptive Experimentation Workshop",
         "venueType": "Talk",
         "isOralPresentation": true,
