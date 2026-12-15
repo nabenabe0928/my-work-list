@@ -34,6 +34,29 @@
         ".memo": "Any memo here. This will not be used by TypeScript."
     },
     {
+        "title": "Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization",
+        "authorNames": [
+            "Shuhei Watanabe",
+            "Kaito Baba",
+            "Eri Sawada",
+            "Yunzhuo Wang",
+            "Yoshihiko Ozaki",
+            "Masashi Shibata"
+        ],
+        "firstAuthors": [
+            "Shuhei Watanabe",
+            "Kaito Baba"
+        ],
+        "venueName": "arXiv:2612.21793",
+        "venueType": "Preprint",
+        "publishedMonth": 12,
+        "publishedYear": 2026,
+        "urls": {
+            "arxiv": "https://arxiv.org/abs/2612.21793",
+            "code": "https://github.com/optuna/optuna"
+        }
+    },
+    {
         "title": "How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance",
         "authorNames": [
             "Takuya Hiraoka",
