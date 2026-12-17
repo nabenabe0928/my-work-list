@@ -92,6 +92,8 @@
         "venueName": "International Conference on Learning Representations",
         "venueNameAbbreviation": "ICLR",
         "venueType": "Conference",
+        "submissionCount": 42762,
+        "acceptanceCount": 10895,
         "isForthcoming": true,
         "publishedMonth": 4,
         "publishedYear": 2027,
@@ -99,7 +101,7 @@
             "paper": "https://openreview.net/forum?id=EORH0gZE8s",
             "arxiv": "https://arxiv.org/abs/2612.10384"
         },
-        ".memo": "TODO: isForthcoming on Apr. submissionCount: 42762, acceptanceCount: XXX"
+        ".memo": "TODO: isForthcoming on Apr."
     },
     {
         "title": "Optuna Constrained Tree-Structured Parzen Estimator Is a Joint Density Generalization of c-TPE",
