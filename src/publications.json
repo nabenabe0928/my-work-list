@@ -184,6 +184,8 @@
         "venueName": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
         "venueNameAbbreviation": "KDD",
         "venueType": "Conference",
+        "submissionCount": 4467,
+        "acceptanceCount": 858,
         "publishedMonth": 8,
         "publishedYear": 2026,
         "urls": {
@@ -191,7 +193,8 @@
             "arxiv": "https://arxiv.org/abs/2601.20800",
             "code": "https://github.com/kAIto47802/condPED-ANOVA",
             "poster": "https://github.com/kAIto47802/condPED-ANOVA/blob/main/poster.pdf"
-        }
+        },
+        ".memo": "Cycle1: 602/3252, Cycle2: 256/1215"
     },
     {
         "title": "Approximation of Box Decomposition Algorithm for Fast Hypervolume-Based Multi-Objective Optimization",
